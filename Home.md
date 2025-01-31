@@ -48,3 +48,93 @@ QC commands found in the source code (ParseQCscript() function).
 | `<X/Y/Z/XR/YR/ZR/LX/LY/LZ/AX/AY/AZ/AXR/AYR/AZR>`     |  Motion flag for animation. | Specifies which axes/rotation to extract motion from. |
 | `animation`  | `animation <smd_file>`                                | Adds an animation from a smd file.                             |
 | `<activity_name>`  | `<activity_name> <weight>`                      |   Sets the activity and weight to the sequence, uses `monsters/activity.h` and `monsters/activitymap.h`          |
+
+
+
+### syntax:
+works :white_check_mark: . (sequence duration: 0.85):
+```
+$sequence walk {
+    "./anims/walk"
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+```
+
+works :white_check_mark: :
+```
+$sequence walk "./anims/walk" {
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+
+```
+works :white_check_mark: :
+```
+$sequence walk { "./anims/walk" 
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+```
+
+works but now duration is 0.57 :white_check_mark: :interrobang: 
+```
+$sequence walk "./anims/walk" 
+{
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+```
+
+works :white_check_mark:
+```
+$sequence walk {
+    animation "./anims/walk"
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+```
+
+doesn't works :x: :
+```
+$sequence walk
+{
+    "./anims/walk" 
+    fps 20
+    loop
+    ACT_WALK 1
+    LX
+    { event 1004 0 "common/npc_step1.wav" }
+}
+```
+
+single-line sequence:
+
+works :white_check_mark: :
+```
+$sequence walk { "./anims/walk" fps 20 loop ACT_WALK 1 LX { event 1004 0 "common/npc_step1.wav" } }
+```
+works :white_check_mark: :
+```
+$sequence walk "./anims/walk" fps 20 loop ACT_WALK 1 LX { event 1004 0 "common/npc_step1.wav" }
+```
+works :white_check_mark: :
+```
+$sequence walk "./anims/walk" { fps 20 loop ACT_WALK 1 LX { event 1004 0 "common/npc_step1.wav" } }
+```
+
