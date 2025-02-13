@@ -2,6 +2,8 @@ Using https://gamebanana.com/mods/4458
 
 | MDL Name          | Windows | Reason/Description                                                                 | Linux |
 |-------------------|---------|------------------------------------------------------------------------------------|-------|
+| Ashtray           | ✅      |                                                                                    |       |
+| ATM               | ✅      |                                                                                    |       |
 | barrier.qc        | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barrier_ref.smd`)  |       |
 | barstool          | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barstool_ref.smd`) |       |
 | birch_tree        | ❌      | Execution finishes but does not work - texture not grabbed (missing texture step)  |       |
