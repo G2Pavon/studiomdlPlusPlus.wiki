@@ -2,15 +2,16 @@ Using https://gamebanana.com/mods/4458
 
 | MDL Name          | Windows | Reason/Description                                                                 | Linux |
 |-------------------|---------|------------------------------------------------------------------------------------|-------|
-| Ashtray           | ✅      |                                                                                    |       |
-| ATM               | ✅      |                                                                                    |       |
-| barrier.qc        | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barrier_ref.smd`)  |       |
-| barstool          | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barstool_ref.smd`) |       |
-| birch_tree        | ❌      | Execution finishes but does not work - texture not grabbed (missing texture step)  |       |
-| cannon            | ❌      | Execution finishes but does not work - stops after grabbing reference (`cannon_ref.smd`) |       |
-| ceiling_fan       | ✅      | Works correctly                                                                   |       |
-| Daffodil          | ✅      | First attempt execution finishes but does not work - texture not grabbed (missing texture step) |       |
-| Explosion_fx      | ❌      | Compiles but is bugged                                                            |       |
+| Ashtray           | ✅      |                                                                                    |   ✅    |
+| ATM               | ✅      |                                                                                    |  ✅     |
+| barrier.qc        | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barrier_ref.smd`)  |  ✅     |
+| barstool          | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barstool_ref.smd`) |   ✅    |
+| birch_tree        | ❌      | bug Animation                                                                      |     ❌  |
+| cannon            | ❌      | Should be [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|  ✅     |
+| ceiling_fan       | ✅      |                                                                                   | ✅      |
+| Daffodil          | ✅      |  Should be [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|   ✅    |
+| ElectricStove       | ✅      |                                                                                   | ✅      |
+| Explosion_fx      | ❌      | bug Animation                                                           |  ❌     |
 | Fireextinguisher  | ❌      | Issue with `texrendermode`                                                        |       |
 | Firelog           | ❌      | Compiles but is bugged                                                            |       |
 | flashlight        | ✅      | Works correctly                                                                   |       |
