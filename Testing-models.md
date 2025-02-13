@@ -14,18 +14,21 @@ Using https://gamebanana.com/mods/4458
 | Explosion_fx      | ❌      | bug Animation                                                           |  ❌     |
 | Fireextinguisher  | ❌      | [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)                                                  |    ✅    |
 | Firelog           | ❌      | bug Animation                                                                     |  ❌   |
-| flashlight        | ✅      | Works correctly                                                                   | ✅    |
-| gibs100           | ✅      | Works correctly                                                                   | ✅    |
-| gibs_bacon        | ✅      | Works correctly                                                                   | ✅    |
-| gibs_topkek       | ✅      | Works correctly                                                                   | ✅    |
-| handdryer         | ❌      | Execution finishes but does not work - stops after grabbing reference (`handdry_ref.smd`) |       |
-| mesafries         | ✅/❌   | Works but not on the first attempt                                                |       |
-| Oildrum           | ❌      | Does not work, but `Oildrum_gibs` works                                           |       |
-| Rockgibs          | ✅      | Works correctly                                                                   |       |
-| Security_camera   | ✅      | Works correctly                                                                   |       |
-| Standfan          | ✅      | Works correctly                                                                   |       |
-| Table             | ✅      | Works correctly                                                                   |       |
-| Toilet            | ✅      | Works correctly                                                                   |       |
-| Tv                | ✅      | Works correctly                                                                   |       |
-| Uflyflag          | ❌      | Bugged animation on both Windows and Linux                                        |       |
-| urinal            | ❌      | Execution finishes but does not work - stops after grabbing reference (`urinal.smd` and `water.smd`) |       |
+| flashlight        | ✅      |                                                                                   | ✅    |
+| gibs100           | ✅      |                                                                                   | ✅    |
+| gibs_bacon        | ✅      |                                                                                   | ✅    |
+| gibs_topkek       | ✅      |                                                                                   | ✅    |
+| GoldSrc_Logo      | ✅      |                                                                                   | ✅    |
+| handdryer         | ❌      | Execution finishes but does not work - stops after grabbing reference (`handdry_ref.smd`) |   ✅     |
+| lavalamp          |         | bug Animation                                                                    | ❌    |
+| lubelump          |  ❌     |[fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)                                                                 | ✅     |
+| mesafries         | ✅/❌   | Works but not on the first attempt                                                |  ✅     |
+| Oildrum           | ❌      | Does not work, but `Oildrum_gibs` works                                           |   ✅    |
+| Rockgibs          | ✅      | Works correctly                                                                   |   ✅    |
+| Security_camera   | ✅      | Works correctly                                                                   |  ✅     |
+| Standfan          | ✅      | Works correctly                                                                   |  ✅     |
+| Table             | ✅      | Works correctly                                                                   |  ✅     |
+| Toilet            | ✅      | Works correctly                                                                   |  ✅     |
+| Tv                | ✅      | Works correctly                                                                   |  ✅     |
+| Uflyflag          | ❌      | bug Animation                                                                     |  ❌     |
+| urinal            | ❌      | [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098) |  ✅     |
