@@ -7,17 +7,17 @@ Using https://gamebanana.com/mods/4458
 | barrier.qc        | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barrier_ref.smd`)  |  ✅     |
 | barstool          | ❌      | Interrupted during processing (^C) - after Grabbing animation (`barstool_ref.smd`) |   ✅    |
 | birch_tree        | ❌      | bug Animation                                                                      |     ❌  |
-| cannon            | ❌      | Should be [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|  ✅     |
+| cannon            | ❌      | [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|  ✅     |
 | ceiling_fan       | ✅      |                                                                                   | ✅      |
-| Daffodil          | ✅      |  Should be [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|   ✅    |
+| Daffodil          | ✅      |  [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)|   ✅    |
 | ElectricStove       | ✅      |                                                                                   | ✅      |
 | Explosion_fx      | ❌      | bug Animation                                                           |  ❌     |
-| Fireextinguisher  | ❌      | Issue with `texrendermode`                                                        |       |
-| Firelog           | ❌      | Compiles but is bugged                                                            |       |
-| flashlight        | ✅      | Works correctly                                                                   |       |
-| gibs100           | ✅      | Works correctly                                                                   |       |
-| gibs_bacon        | ✅      | Works correctly                                                                   |       |
-| gibs_topkek       | ✅      | Works correctly                                                                   |       |
+| Fireextinguisher  | ❌      | [fixed](https://github.com/G2Pavon/studiomdlPlusPlus/commit/7b44b774d855544bc70ce744007bb141c40f7098)                                                  |    ✅    |
+| Firelog           | ❌      | bug Animation                                                                     |  ❌   |
+| flashlight        | ✅      | Works correctly                                                                   | ✅    |
+| gibs100           | ✅      | Works correctly                                                                   | ✅    |
+| gibs_bacon        | ✅      | Works correctly                                                                   | ✅    |
+| gibs_topkek       | ✅      | Works correctly                                                                   | ✅    |
 | handdryer         | ❌      | Execution finishes but does not work - stops after grabbing reference (`handdry_ref.smd`) |       |
 | mesafries         | ✅/❌   | Works but not on the first attempt                                                |       |
 | Oildrum           | ❌      | Does not work, but `Oildrum_gibs` works                                           |       |
